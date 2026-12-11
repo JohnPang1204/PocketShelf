@@ -1,0 +1,14 @@
+PocketShelf 安装说明
+
+1. 双击打开 PocketShelf-1.0.dmg，把 PocketShelf 拖进 Applications 文件夹。
+2. 打开「应用程序」，双击 PocketShelf。
+   第一次会提示"无法验证开发者"，点「完成」（不要点移到废纸篓）。
+3. 打开 系统设置 → 隐私与安全性，拉到最下面，
+   看到"已阻止 PocketShelf…"，点「仍要打开」，输入密码确认。
+4. 之后就能正常打开了。它没有 Dock 图标，在屏幕右上角菜单栏找托盘图标。
+
+如果第 3 步找不到按钮，打开"终端"，粘贴这行后按回车，然后再打开一次：
+xattr -dr com.apple.quarantine /Applications/PocketShelf.app
+
+用法：拖文件时左右晃两下鼠标 → 弹出架子，把文件放上去，切到别的地方再拖出来。
+快捷键 ⌃⌥D 直接开一个空架子。
